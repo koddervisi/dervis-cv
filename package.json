@@ -1,0 +1,30 @@
+{
+  "name": "dervis-cv",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Açık kaynak, sunucusuz, ATS uyumlu vektörel PDF CV oluşturucu",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "verify": "node scripts/run-verify.mjs"
+  },
+  "dependencies": {
+    "@react-pdf/renderer": "^4.3.0",
+    "lucide-react": "^0.511.0",
+    "motion": "^12.15.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.8",
+    "@types/react": "^19.1.4",
+    "@types/react-dom": "^19.1.4",
+    "@vitejs/plugin-react": "^4.5.0",
+    "pdfjs-dist": "^6.5.438",
+    "tailwindcss": "^4.1.8",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5"
+  }
+}
